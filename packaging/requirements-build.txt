@@ -1,0 +1,4 @@
+# Build-time only (not needed to run the app). Install into .venv with:
+#   .venv\Scripts\python.exe -m pip install -r packaging\requirements-build.txt
+# Inno Setup 6 (ISCC.exe) is also required: https://jrsoftware.org/isdl.php
+pyinstaller==6.22.3

@@ -1,0 +1,56 @@
+# Python virtual environment (recreate with: python -m venv .venv)
+.venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build output (generated, not source)
+build/
+dist/
+packaging/generated/
+
+# Local logs / temporary files
+*.log
+*.tmp
+*.bak
+
+# Secrets and local environment files (never commit API keys)
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+deepgram.key
+gemini.key
+*.ini
+*.db
+*.sqlite3
+
+# User data (recordings, transcripts, word list)
+*.wav
+wordlist.json
+Recordings/
+Transcripts/
+
+# Generated binaries / icons
+*.exe
+*.ico
+
+# Model files (downloaded/bundled at build time, not source)
+models/
+*.bin
+*.onnx
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
